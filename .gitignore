@@ -33,7 +33,7 @@ hardware/gerbers/
 
 # Credentials (Wi-Fi, MQTT) - NEVER commit them.
 # Keep only the secrets.example.h template in the repository.
-firmware/include/secrets.h
+software/firmware/include/secrets.h
 .env
 
 # ===== Web dashboard / tooling =====
